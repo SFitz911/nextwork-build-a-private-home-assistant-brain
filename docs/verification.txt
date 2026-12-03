@@ -1,0 +1,5 @@
+$ python3 -m py_compile tools/ha.py tools/setup.py tools/voice.py tools/secret_mission.py tools/safety_brief.py && bash -n up.sh && bash -n down.sh && python3 -c "import json;v=json.load(open('docs/02-private-echo-pipeline.json'));assert v['spoken_run']['heard'].lower()=='turn off workshop light' and v['debug_text_run']['state_after']=='off';s=json.load(open('docs/03-secret-mission.json'));assert all(x['assist_reply']=='Workshop mode changed' and x['state_before']!=x['state_after'] for x in s);d=json.load(open('docs/01-device-and-missing-engines.json'));assert d['typed_assist']['state_after']=='on' and d['voice_engines_before']['stt_providers']==[]" && grep -q 'Fire OS 6574.1' docs/echo-conversion-safety-brief.md && echo HA OK
+
+HA OK
+
+[exit code 0]

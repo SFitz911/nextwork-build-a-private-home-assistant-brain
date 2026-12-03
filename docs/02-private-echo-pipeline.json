@@ -1,0 +1,49 @@
+{
+ "stt_providers": [
+  "stt.speech_to_phrase"
+ ],
+ "tts_providers": [
+  "tts.google_translate_en_com",
+  "tts.piper"
+ ],
+ "pipeline": {
+  "name": "Private Echo",
+  "conversation_engine": "conversation.home_assistant",
+  "stt_engine": "stt.speech_to_phrase",
+  "tts_engine": "tts.piper",
+  "tts_voice": "en_US-lessac-medium"
+ },
+ "debug_text_run": {
+  "stages": [
+   "run-start",
+   "intent-start",
+   "intent-end",
+   "tts-start",
+   "tts-end",
+   "run-end"
+  ],
+  "reply": "Turned off the switch",
+  "tts_audio": "/api/tts_proxy/gTcHxscgOp1dLmagyJzV_w.mp3",
+  "state_after": "off",
+  "tts_audio_bytes": 18405
+ },
+ "spoken_run": {
+  "spoken_by": "Piper (synthetic voice standing in for a microphone)",
+  "audio_seconds": 2.99,
+  "stages": [
+   "run-start",
+   "stt-start",
+   "stt-vad-start",
+   "stt-end",
+   "intent-start",
+   "intent-end",
+   "tts-start",
+   "tts-end",
+   "run-end"
+  ],
+  "heard": "turn off Workshop Light",
+  "reply": "Turned off the switch",
+  "tts_audio": "/api/tts_proxy/oONf3UYzbL_zZMi8j8G7CA.mp3",
+  "state_after": "off"
+ }
+}

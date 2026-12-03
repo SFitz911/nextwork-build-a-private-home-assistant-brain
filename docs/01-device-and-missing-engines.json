@@ -1,0 +1,29 @@
+{
+ "onboarding": "local owner account created (credentials kept in ~/.nw-ha, not in the repo); onboarding finished",
+ "helper": {
+  "entity_id": "input_boolean.workshop_light",
+  "exposed_to_assist": true
+ },
+ "dashboard": "took control of the default dashboard and added Workshop Light (entities + tile cards)",
+ "typed_assist": {
+  "command": "turn on Workshop Light",
+  "state_before": "off",
+  "state_after": "on",
+  "assist_reply": "Turned on the switch",
+  "response_type": "action_done"
+ },
+ "voice_engines_before": {
+  "pipelines": [
+   {
+    "name": "Home Assistant",
+    "conversation_engine": "conversation.home_assistant",
+    "stt_engine": null,
+    "tts_engine": null
+   }
+  ],
+  "stt_providers": [],
+  "tts_providers": [
+   "tts.google_translate_en_com"
+  ]
+ }
+}
